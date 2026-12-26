@@ -1,0 +1,13 @@
+services:
+  web:
+    image: nginx
+    ports:
+      - "${WEB_PORT}:80"
+
+  database:
+    image: mongo
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
