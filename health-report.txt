@@ -1,0 +1,2 @@
+NETWORK MONITORING HEALTH REPORT
+Status: All services checked
